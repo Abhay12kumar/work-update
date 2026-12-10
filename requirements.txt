@@ -1,0 +1,7 @@
+streamlit
+openai
+anthropic
+python-dotenv
+python-docx
+openpyxl
+pypdf
